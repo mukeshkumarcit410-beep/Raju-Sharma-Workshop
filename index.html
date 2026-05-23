@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raju Sharma Workshop</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Official Top Bar -->
+    <div class="official-top-bar">
+        <div class="top-bar-left">
+            <img src="https://upload.wikimedia.org/wikipedia/en/4/41/Flag_of_India.svg" alt="India Flag" style="width: 18px; height: 12px; border-radius: 2px;">
+            <span class="top-bar-text">This is the <strong>official website</strong> of Raju Sharma Workshop.</span>
+            <button class="how-you-know-btn">Here's how you know <span>⌄</span></button>
+        </div>
+        <div class="top-bar-right">
+            <button class="font-size-btn" id="fontDecrease" title="Decrease Font Size">A-</button>
+            <button class="font-size-btn active" id="fontReset" title="Reset Font Size">A</button>
+            <button class="font-size-btn" id="fontIncrease" title="Increase Font Size">A+</button>
+        </div>
+    </div>
+
+    <header class="top-nav">
+        <div class="logo-area" style="cursor: pointer;" onclick="window.location.href='index.html'">
+            <img src="logo.png" alt="RSW Logo" style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover;">
+            <div class="logo-text">
+                <span class="company-name">Raju Sharma Workshop</span>
+                <span class="tagline">TRUCK CHASSIS REPAIR</span>
+            </div>
+        </div>
+        <div class="nav-actions">
+            <a href="help-center.html" class="nav-link">Help Center <span class="icon">?</span></a>
+            <a href="#" id="galleryBtn" class="nav-link">Gallery <span class="icon">🖼️</span></a>
+            <a href="#" id="serviceUpdatesBtn" class="nav-link">Service Updates <span class="icon">🔔</span></a>
+            <button onclick="window.location.href='login.html'" class="btn btn-secondary">Login</button>
+            <button onclick="window.location.href='register.html'" class="btn btn-primary">Register <span style="font-size: 1rem; margin-left:4px;">→</span></button>
+        </div>
+    </header>
+
+    <main class="dashboard">
+        <!-- Left Column -->
+        <section class="col-left card animate-on-scroll">
+            <h2 class="section-title">Welcome Portal</h2>
+            <div class="center-content">
+                <img src="logo.png" alt="RSW Logo" style="width: 80px; height: 80px; border-radius: 16px; object-fit: cover; margin: 0 auto 1rem; display: block;">
+                <h3>Raju Sharma Workshop</h3>
+                <p class="subtitle">EST. 1998</p>
+            </div>
+            
+            <p class="description">
+                Welcome to your one-stop solution for all heavy-duty truck chassis repairs. We ensure complete transparency, robust fixes, and stress-free maintenance for your fleet. Whether you are dealing with a minor crack or a major alignment issue, our portal and workshop guide you at every step with clarity and confidence.
+            </p>
+            <p class="description">
+                Here, you can book appointments, check service status, upload vehicle documents, and pay fees — all in one secure place. No more running around or waiting in long queues; everything is digital, organized, and available 24x7 so you can manage your fleet's health at your own pace.
+            </p>
+            <p class="description">
+                This portal showcases how modern truck maintenance should feel: intuitive, paperless, and customer-centric. Explore our specialized services, simulate the repair flow, and see how our expertise gets your trucks back on the road safely.
+            </p>
+        </section>
+
+        <!-- Middle Column -->
+        <section class="col-middle">
+            <!-- Featured Slider Card -->
+            <div class="card featured-card" id="homeAutoSlider">
+                <div class="home-slides">
+                    <div class="home-slide active" style="background-image: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.8)), url('truck1.jpg');">
+                        <span class="badge">Featured</span>
+                        <h2 class="featured-title">Specialists in Multi-Axle Truck Chassis Straightening</h2>
+                        <button class="btn btn-white">View Services</button>
+                    </div>
+                    <div class="home-slide" style="background-image: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.8)), url('truck2.jpg');">
+                        <span class="badge">Expertise</span>
+                        <h2 class="featured-title">Precision Frame Welding and Structural Reinforcement</h2>
+                        <button class="btn btn-white">View Services</button>
+                    </div>
+                    <div class="home-slide" style="background-image: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.8)), url('truck3.jpg');">
+                        <span class="badge">Reliable</span>
+                        <h2 class="featured-title">Complete Underbody & Heavy Axle Repair Solutions</h2>
+                        <button class="btn btn-white">View Services</button>
+                    </div>
+                </div>
+                
+                <div class="carousel-dots home-slider-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+
+            <!-- Action Card -->
+            <div class="card action-card">
+                <h2>Book A Repair Service</h2>
+                <p>Join our premium maintenance cycle and shape your fleet's future with our specialized repair programmes.</p>
+                <div class="action-buttons">
+                    <button id="newAppointmentBtn" class="btn btn-white-outline">New Appointment</button>
+                    <button id="viewCatalogBtn" class="btn btn-white-outline">View Catalog</button>
+                </div>
+            </div>
+
+            <!-- Bottom Row -->
+            <div class="bottom-row">
+                <div class="card small-card" id="workingHoursBtn" style="cursor: pointer; transition: transform 0.2s;" onmouseover="this.style.transform='scale(1.02)'" onmouseout="this.style.transform='scale(1)'">
+                    <div class="icon-wrap red-icon">📅</div>
+                    <div>
+                        <h4>Working Hours</h4>
+                        <p class="highlight-text red-text">Mon-Sat, 9AM-8PM</p>
+                    </div>
+                </div>
+                <div class="card small-card">
+                    <div class="icon-wrap blue-icon">👤</div>
+                    <div>
+                        <p>Track your repair status</p>
+                        <a href="login.html" class="link">Login</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Right Column -->
+        <section class="col-right card">
+            <div class="header-with-btn">
+                <h2>Recent Updates</h2>
+                <button id="viewAllUpdatesBtn" class="btn btn-light">View All</button>
+            </div>
+            
+            <div class="notice-list">
+                <div class="notice-item">
+                    <span class="date">3 days ago</span>
+                    <p>Customers are advised to provide their GSTIN while booking an appointment for seamless billing.</p>
+                    <a href="#" class="read-more">Read Notice →</a>
+                </div>
+                <div class="notice-item">
+                    <span class="date">5 days ago</span>
+                    <p>We are now equipped with advanced laser alignment tools for multi-axle trailers. Book now.</p>
+                    <a href="#" class="read-more">Read Notice →</a>
+                </div>
+                <div class="notice-item">
+                    <span class="date">1 week ago</span>
+                    <p>Monsoon special checkup available. Prevent rust and structural weakness.</p>
+                    <a href="#" class="read-more">Read Notice →</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Mini Info Section (Pre-Footer) -->
+    <section class="mini-info-section animate-on-scroll">
+        <div class="mini-info-grid">
+            <div class="mini-card about-mini" onclick="document.getElementById('aboutUsBtn').click();">
+                <div class="mini-icon">🏢</div>
+                <div class="mini-content">
+                    <h4>About Workshop</h4>
+                    <span>25+ Years Experience →</span>
+                </div>
+            </div>
+            
+            <div class="mini-card contact-mini" onclick="document.getElementById('contactSupportModal').style.display='flex';">
+                <div class="mini-icon">📞</div>
+                <div class="mini-content">
+                    <h4>Contact Support</h4>
+                    <span>24/7 Breakdown Help →</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-top">
+            <!-- Column 1: Info -->
+            <div class="footer-col">
+                <div class="footer-brand">
+                    <div class="footer-logo-box">
+                        <img src="logo.png" alt="RSW Logo">
+                    </div>
+                    <div class="logo-text">
+                        <span class="company-name">Raju Sharma Workshop</span>
+                        <span class="tagline">TRUCK CHASSIS REPAIR</span>
+                    </div>
+                </div>
+                <div class="footer-address">
+                    <p class="address-main">Dhanki More, kumhrar Patna-20</p>
+                    <p class="address-sub">Mobile: 9525394958<br>Email: harshsmarty058@gmail.com</p>
+                </div>
+                
+                <!-- Small Footer Map -->
+                <div class="footer-map" style="margin-top: 1.5rem; width: 100%; max-width: 320px; height: 140px; border-radius: 8px; overflow: hidden; border: 1px solid rgba(255,255,255,0.1); box-shadow: 0 4px 6px rgba(0,0,0,0.3);">
+                    <iframe src="https://maps.google.com/maps?q=Raju%20sharma%20Workshop%20dhanki%20more&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+            
+            <!-- Column 2: Workshop Services -->
+            <div class="footer-col">
+                <h4 class="footer-heading">Our Services</h4>
+                <ul class="footer-links">
+                    <li><a href="#" onclick="document.getElementById('viewCatalogBtn').click(); return false;"><span>→</span> Chassis Straightening</a></li>
+                    <li><a href="#" onclick="document.getElementById('viewCatalogBtn').click(); return false;"><span>→</span> Laser Wheel Alignment</a></li>
+                    <li><a href="#" onclick="document.getElementById('viewCatalogBtn').click(); return false;"><span>→</span> Heavy Axle Repair</a></li>
+                    <li><a href="#" onclick="document.getElementById('viewCatalogBtn').click(); return false;"><span>→</span> Suspension Overhaul</a></li>
+                    <li><a href="#" onclick="document.getElementById('viewCatalogBtn').click(); return false;"><span>→</span> Frame Welding & Fabrication</a></li>
+                    <li><a href="#" onclick="document.getElementById('viewCatalogBtn').click(); return false;"><span>→</span> 24/7 Breakdown Assistance</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Important Links -->
+            <div class="footer-col">
+                <h4 class="footer-heading">Important Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#" onclick="document.getElementById('aboutUsBtn').click(); return false;"><span>→</span> About Workshop</a></li>
+                    <li><a href="#" onclick="document.getElementById('workingHoursBtn').click(); return false;"><span>→</span> Working Hours</a></li>
+                    <li><a href="help-center.html"><span>→</span> Help Center (FAQs)</a></li>
+                    <li><a href="#" onclick="document.getElementById('contactSupportModal').style.display='flex'; return false;"><span>→</span> Emergency Support</a></li>
+                    <li><a href="login.html"><span>→</span> Staff Login</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="footer-bottom-left">Content by Raju Sharma Workshop</div>
+            <div class="footer-bottom-right">
+                <span style="color: #64748b;">Designed and Developed by <strong style="color: white; font-weight: normal;">RSW Tech</strong></span>
+                <span style="color: #64748b;">An Initiative by <strong style="color: white; font-weight: normal;">Ministry of Transport</strong></span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <!-- Working Hours Modal -->
+    <div id="workingHoursModal" class="modal">
+        <div class="modal-content" style="max-width: 400px; text-align: center;">
+            <span class="close-btn" id="closeWorkingHours">&times;</span>
+            <div style="font-size: 3rem; margin-bottom: 1rem;">🕒</div>
+            <h2 style="margin-bottom: 1.5rem; color: var(--primary-color);">Working Hours</h2>
+            
+            <ul style="list-style: none; padding: 0; margin-bottom: 1.5rem; font-size: 1.1rem; color: var(--text-secondary); line-height: 2;">
+                <li style="display: flex; justify-content: space-between; border-bottom: 1px solid #e2e8f0; padding-bottom: 0.5rem;">
+                    <strong>Mon - Sat:</strong> <span style="color: #0f172a; font-weight: 500;">9:00 AM - 8:00 PM</span>
+                </li>
+                <li style="display: flex; justify-content: space-between; padding-top: 0.5rem;">
+                    <strong>Sunday:</strong> <span style="color: #ef4444; font-weight: 600;">Closed</span>
+                </li>
+            </ul>
+            
+            <div style="background: #eff6ff; padding: 1rem; border-radius: 8px; border-left: 4px solid var(--primary-color);">
+                <p style="margin: 0; font-size: 0.9rem; color: #1e293b;">
+                    <strong>Need Help?</strong> 24/7 Emergency Breakdown Service is available for registered fleets.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- More Menu Dropdown Modal -->
+    <div id="moreModal" class="modal">
+        <div class="modal-content" style="max-width: 300px;">
+            <span class="close-btn" id="closeMore">&times;</span>
+            <h2>More Options</h2>
+            <div style="display: flex; flex-direction: column; gap: 1rem; margin-top: 1.5rem;">
+                <a href="#" id="aboutUsBtn" class="btn btn-secondary" style="text-align: center;">About Us</a>
+                <a href="#" onclick="document.getElementById('contactSupportModal').style.display='flex'; document.getElementById('moreModal').style.display='none'; return false;" class="btn btn-secondary" style="text-align: center;">Contact Support</a>
+                <a href="#" class="btn btn-secondary" style="text-align: center;">Careers</a>
+                <a href="#" class="btn btn-secondary" style="text-align: center;">Terms & Conditions</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gallery Modal (Unique Design) -->
+    <div id="galleryModal" class="modal gallery-modal-bg">
+        <div class="modal-content gallery-modal-content">
+            <span class="close-btn gallery-close" id="closeGallery">&times;</span>
+            
+            <div class="gallery-header">
+                <h2>Our Workshop Showcase</h2>
+                <p>Swipe horizontally to explore our heavy-duty repair facilities and recent projects.</p>
+            </div>
+            
+            <div class="gallery-showcase">
+                <div class="gallery-card"><img src="truck1.jpg" alt="Chassis Straightening"><div class="img-caption">Chassis Straightening</div></div>
+                <div class="gallery-card"><img src="truck2.jpg" alt="Frame Welding"><div class="img-caption">Frame Welding</div></div>
+                <div class="gallery-card"><img src="truck3.jpg" alt="Underbody Repair"><div class="img-caption">Underbody Repair</div></div>
+                <div class="gallery-card"><img src="truck4.jpg" alt="Heavy Axle Fix"><div class="img-caption">Heavy Axle Fix</div></div>
+                <div class="gallery-card"><img src="truck5.jpg" alt="Custom Metal Work"><div class="img-caption">Custom Metal Work</div></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- All Updates Modal -->
+    <div id="allUpdatesModal" class="modal">
+        <div class="modal-content" style="max-width: 600px;">
+            <span class="close-btn" id="closeAllUpdates">&times;</span>
+            <h2>All Service Updates</h2>
+            <div class="notice-list" style="margin-top: 1.5rem; max-height: 400px; overflow-y: auto; overflow-x: hidden; padding-right: 1rem; padding-left: 0.5rem; padding-bottom: 0.5rem;">
+                <div class="notice-item">
+                    <span class="date">3 days ago</span>
+                    <p>Customers are advised to provide their GSTIN while booking an appointment for seamless billing.</p>
+                </div>
+                <div class="notice-item">
+                    <span class="date">5 days ago</span>
+                    <p>We are now equipped with advanced laser alignment tools for multi-axle trailers. Book now.</p>
+                </div>
+                <div class="notice-item">
+                    <span class="date">1 week ago</span>
+                    <p>Monsoon special checkup available. Prevent rust and structural weakness.</p>
+                </div>
+                <div class="notice-item">
+                    <span class="date">2 weeks ago</span>
+                    <p>Workshop will remain closed on the upcoming public holiday. Please plan your services accordingly.</p>
+                </div>
+                <div class="notice-item">
+                    <span class="date">1 month ago</span>
+                    <p>New spare parts inventory arrived for heavy duty suspension systems.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notice Detail Modal -->
+    <div id="noticeDetailModal" class="modal">
+        <div class="modal-content" style="max-width: 500px;">
+            <span class="close-btn" id="closeNoticeDetail">&times;</span>
+            <div style="margin-bottom: 1rem; display: flex; align-items: center;">
+                <span class="badge" id="noticeDetailBadge" style="background-color: #ef4444; color: white; padding: 2px 6px; border-radius: 4px; font-size: 0.7rem; font-weight: bold; display: none;">NEW</span>
+                <span class="date" id="noticeDetailDate" style="font-size: 0.85rem; color: #64748b; margin-left: 0.5rem;"></span>
+            </div>
+            <h2 id="noticeDetailTitle" style="margin-bottom: 1rem; color: var(--text-primary); font-size: 1.25rem;">Official Notice</h2>
+            <div style="background: #f8fafc; padding: 1.5rem; border-radius: 8px; border: 1px solid #e2e8f0;">
+                <p id="noticeDetailContent" style="color: var(--text-secondary); line-height: 1.6; margin: 0;"></p>
+            </div>
+            <div style="margin-top: 1.5rem; text-align: right;">
+                <button class="btn btn-primary" onclick="document.getElementById('noticeDetailModal').style.display='none'">Got it</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Appointment Modal -->
+    <div id="appointmentModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeAppointment">&times;</span>
+            <h2>Book New Appointment</h2>
+            <form class="auth-form" onsubmit="event.preventDefault(); alert('Appointment requested successfully!'); document.getElementById('appointmentModal').style.display='none';">
+                <div class="form-group">
+                    <label>Truck Number</label>
+                    <input type="text" placeholder="e.g. MH 12 AB 1234" required>
+                </div>
+                <div class="form-group">
+                    <label>Preferred Date</label>
+                    <input type="date" required>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Confirm Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Catalog Modal -->
+    <div id="catalogModal" class="modal">
+        <div class="modal-content" style="max-width: 500px;">
+            <span class="close-btn" id="closeCatalog">&times;</span>
+            <h2>Service Catalog</h2>
+            <ul style="margin-top: 1rem; line-height: 1.8; color: var(--text-secondary); padding-left: 1.5rem;">
+                <li>Heavy Duty Chassis Straightening</li>
+                <li>Structural Crack Welding</li>
+                <li>Multi-Axle Alignment</li>
+                <li>Rust Prevention Coating</li>
+                <li>Suspension System Repair</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- About Us Modal -->
+    <div id="aboutUsModal" class="modal">
+        <div class="modal-content" style="max-width: 500px;">
+            <span class="close-btn" id="closeAboutUs">&times;</span>
+            <h2>About Raju Sharma Workshop</h2>
+            <p style="margin-top: 1rem; line-height: 1.6; color: var(--text-secondary);">Established in 1998, Raju Sharma Workshop is a premier truck repair facility specializing in heavy-duty chassis repair, straightening, and alignment. With decades of experience and state-of-the-art tools, we ensure your fleet stays on the road safely and efficiently.</p>
+        </div>
+    </div>
+
+    <!-- Contact Support Modal -->
+    <div id="contactSupportModal" class="modal">
+        <div class="modal-content contact-modal-content">
+            <span class="close-btn" onclick="document.getElementById('contactSupportModal').style.display='none';">&times;</span>
+            <div class="contact-header">
+                <div class="pulse-icon">📞</div>
+                <h2>24/7 Support Team</h2>
+            </div>
+            <p class="contact-desc">Need immediate assistance? We are here to help you get back on the road safely.</p>
+            
+            <div class="contact-options">
+                <div class="contact-method call">
+                    <span class="method-icon">📱</span>
+                    <div class="method-details">
+                        <span class="method-label">Direct Phone</span>
+                        <strong class="method-value">9525394958</strong>
+                    </div>
+                    <button class="action-btn">Call Now</button>
+                </div>
+
+                <div class="contact-method email">
+                    <span class="method-icon">✉️</span>
+                    <div class="method-details">
+                        <span class="method-label">Support Email</span>
+                        <strong class="method-value">harshsmarty058@gmail.com</strong>
+                    </div>
+                    <button class="action-btn">Email Us</button>
+                </div>
+
+                <div class="contact-method emergency">
+                    <span class="method-icon">🚨</span>
+                    <div class="method-details">
+                        <span class="method-label">Emergency Helpline</span>
+                        <strong class="method-value">9525394958</strong>
+                    </div>
+                    <button class="action-btn emergency-btn">SOS</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

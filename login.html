@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Raju Sharma Workshop</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body class="bg-light">
+    <!-- Official Top Bar -->
+    <div class="official-top-bar">
+        <div class="top-bar-left">
+            <img src="https://upload.wikimedia.org/wikipedia/en/4/41/Flag_of_India.svg" alt="India Flag"
+                style="width: 18px; height: 12px; border-radius: 2px;">
+            <span class="top-bar-text">This is the <strong>official website</strong> of Raju Sharma Workshop.</span>
+            <button class="how-you-know-btn">Here's how you know <span>⌄</span></button>
+        </div>
+        <div class="top-bar-right">
+            <button class="font-size-btn" id="fontDecrease" title="Decrease Font Size">A-</button>
+            <button class="font-size-btn active" id="fontReset" title="Reset Font Size">A</button>
+            <button class="font-size-btn" id="fontIncrease" title="Increase Font Size">A+</button>
+        </div>
+    </div>
+
+    <!-- Top Navigation -->
+    <header class="top-nav">
+        <div class="logo-area" style="cursor: pointer;" onclick="window.location.href='index.html'">
+            <img src="logo.png" alt="RSW Logo"
+                style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover;">
+            <div class="logo-text">
+                <span class="company-name">Raju Sharma Workshop</span>
+                <span class="tagline">TRUCK CHASSIS REPAIR</span>
+            </div>
+        </div>
+        <div class="nav-actions">
+            <a href="index.html" class="nav-link"><span class="icon">🏠</span> Back to Home</a>
+            <a href="help-center.html" class="nav-link">Help Center <span class="icon">?</span></a>
+            <a href="index.html" class="nav-link">Public Notice <span class="icon">🔔</span></a>
+            <button onclick="window.location.href='login.html'" class="btn btn-secondary">Login</button>
+            <button onclick="window.location.href='register.html'" class="btn btn-primary">Register <span
+                    style="font-size: 1rem; margin-left:4px;">→</span></button>
+        </div>
+    </header>
+
+    <main class="auth-page">
+        <div class="auth-header">
+            <h2>Login : <span class="fw-normal">Already Registered Users</span></h2>
+        </div>
+
+        <div class="auth-container">
+            <!-- Left Side: Instructions -->
+            <div class="auth-instructions">
+                <h3><span class="icon">ℹ️</span> Important Instructions</h3>
+
+                <div class="instruction-list">
+                    <div class="instruction-step">
+                        <div class="step-num">01</div>
+                        <p>Registered phone number and email must be active. Customers can only log in through their
+                            <strong>registered credentials.</strong></p>
+                    </div>
+                    <div class="instruction-step">
+                        <div class="step-num">02</div>
+                        <p>Booking details, invoices, and service updates will be sent to the registered email address
+                            and phone number exclusively.</p>
+                    </div>
+                    <div class="instruction-step">
+                        <div class="step-num">03</div>
+                        <p>Applicant must use his/her own <strong>active email</strong> address. Never share your
+                            passwords.</p>
+                    </div>
+                    <div class="instruction-step">
+                        <div class="step-num">04</div>
+                        <p>The Email address provided by the applicant must be <strong>functional</strong> and you must
+                            have access to it throughout the repair cycle.</p>
+                    </div>
+                    <div class="instruction-step">
+                        <div class="step-num">05</div>
+                        <p>Customers are encouraged to use the latest version of <strong>Google Chrome, Microsoft
+                                Edge</strong> web browsers for accessing the dashboard.</p>
+                    </div>
+                </div>
+
+                <div class="help-box">
+                    <span class="icon">❓</span> Need help? info@rsworkshop.in
+                </div>
+            </div>
+
+            <!-- Right Side: Form -->
+            <div class="auth-form-container">
+                <h3 class="form-title">Login</h3>
+
+                <form class="auth-form-main"
+                    onsubmit="event.preventDefault(); alert('Login Successful'); window.location.href='index.html';">
+                    <div class="form-group-modern">
+                        <label>ENTER REGISTERED EMAIL ID / PHONE</label>
+                        <input type="text" placeholder="Enter Registered Email or Phone" required>
+                    </div>
+
+                    <div class="form-group-modern">
+                        <label>PASSWORD</label>
+                        <div class="password-input">
+                            <input type="password" placeholder="••••••••" required>
+                            <span class="eye-icon">👁️</span>
+                        </div>
+                    </div>
+
+                    <div class="form-group-modern captcha-group" style="margin-top: 1rem;">
+                        <label>CAPTCHA VERIFICATION</label>
+                        <div class="captcha-box">
+                            <img src="https://dummyimage.com/180x50/e2e8f0/0f172a&text=xP9k2A" alt="Captcha"
+                                class="captcha-img">
+                            <span class="refresh-icon">↻</span>
+                        </div>
+                    </div>
+
+                    <div class="form-group-modern">
+                        <label>ENTER CAPTCHA</label>
+                        <input type="text" placeholder="------" required>
+                    </div>
+
+                    <button type="submit" class="btn-auth-submit">Login →</button>
+
+                    <div class="auth-links">
+                        <a href="#"
+                            onclick="prompt('Enter your registered email or phone to reset password:'); alert('If an account exists, a reset link will be sent shortly.'); return false;">Forgot
+                            Password? →</a>
+                        <a href="#"
+                            onclick="prompt('Enter your registered email or phone to resend code:'); alert('Verification code sent successfully.'); return false;">Resend
+                            Account Verification Code →</a>
+                        <a href="register.html" style="color: #2563eb; font-weight: 600; margin-top: 0.5rem;">New User?
+                            Create Account →</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

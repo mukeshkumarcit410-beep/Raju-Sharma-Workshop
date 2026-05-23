@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Center - Raju Sharma Workshop</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="bg-light">
+    <!-- Official Top Bar -->
+    <div class="official-top-bar">
+        <div class="top-bar-left">
+            <img src="https://upload.wikimedia.org/wikipedia/en/4/41/Flag_of_India.svg" alt="India Flag" style="width: 18px; height: 12px; border-radius: 2px;">
+            <span class="top-bar-text">This is the <strong>official website</strong> of Raju Sharma Workshop.</span>
+            <button class="how-you-know-btn">Here's how you know <span>⌄</span></button>
+        </div>
+        <div class="top-bar-right">
+            <button class="font-size-btn" id="fontDecrease" title="Decrease Font Size">A-</button>
+            <button class="font-size-btn active" id="fontReset" title="Reset Font Size">A</button>
+            <button class="font-size-btn" id="fontIncrease" title="Increase Font Size">A+</button>
+        </div>
+    </div>
+
+    <!-- Top Navigation from index.html -->
+    <header class="top-nav">
+        <div class="logo-area" style="cursor: pointer;" onclick="window.location.href='index.html'">
+            <img src="logo.png" alt="RSW Logo" style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover;">
+            <div class="logo-text">
+                <span class="company-name">Raju Sharma Workshop</span>
+                <span class="tagline">TRUCK CHASSIS REPAIR</span>
+            </div>
+        </div>
+        <div class="nav-actions">
+            <a href="index.html" class="nav-link"><span class="icon">🏠</span> Back to Home</a>
+            <a href="help-center.html" class="nav-link">Help Center <span class="icon">?</span></a>
+            <button class="btn btn-secondary" onclick="window.location.href='login.html'">Login</button>
+            <button class="btn btn-primary" onclick="window.location.href='register.html'">Register</button>
+        </div>
+    </header>
+
+    <main class="help-center-page">
+        <div class="breadcrumb">
+            <a href="index.html">🏠</a> / <span>HELP CENTER</span>
+        </div>
+
+        <section class="help-hero">
+            <h1>How can we help you?</h1>
+            <p>Search for answers about admissions, payments, or account settings.</p>
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" placeholder="Ask a question...">
+            </div>
+        </section>
+
+        <section class="help-categories">
+            <div class="category-card active">
+                <div class="cat-icon blue-bg" style="font-size: 1.5rem;">💳</div>
+                <h4>Payment issues</h4>
+                <span class="dot-red"></span>
+            </div>
+            <div class="category-card">
+                <div class="cat-icon green-bg" style="font-size: 1.5rem;">🛠️</div>
+                <h4>Technical FAQs</h4>
+                <span class="dot-red"></span>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <div class="faq-header">
+                <h3>Help Center <span style="font-weight: 400; color: #94a3b8;">- Frequently Asked Questions</span></h3>
+                <div class="faq-actions">
+                    <button class="btn-expand">Expand All +</button>
+                    <button class="btn-filter">→ Payment issues</button>
+                </div>
+            </div>
+
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><span class="q-icon">❓</span> How can I pay the application fee?</span>
+                        <span class="dropdown-icon"><span class="dot-red-small"></span> ⌄</span>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><span class="q-icon">❓</span> Payment deducted but application not submitted. What to do?</span>
+                        <span class="dropdown-icon"><span class="dot-red-small"></span> ⌄</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
